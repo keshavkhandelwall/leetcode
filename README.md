@@ -66,4 +66,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/keshavkhandelwall/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/keshavkhandelwall/leetcode/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/keshavkhandelwall/leetcode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/keshavkhandelwall/leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
