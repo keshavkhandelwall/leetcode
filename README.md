@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keshavkhandelwall/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/keshavkhandelwall/leetcode/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/keshavkhandelwall/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/keshavkhandelwall/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
