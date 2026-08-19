@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keshavkhandelwall/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/keshavkhandelwall/leetcode/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/keshavkhandelwall/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/keshavkhandelwall/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/keshavkhandelwall/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Linked List
 |  |
@@ -80,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/keshavkhandelwall/leetcode/tree/master/0002-add-two-numbers) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
 <!---LeetCode Topics End-->
