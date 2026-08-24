@@ -74,12 +74,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/keshavkhandelwall/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0010-regular-expression-matching](https://github.com/keshavkhandelwall/leetcode/tree/master/0010-regular-expression-matching) |
 | [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [0257-binary-tree-paths](https://github.com/keshavkhandelwall/leetcode/tree/master/0257-binary-tree-paths) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/keshavkhandelwall/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/keshavkhandelwall/leetcode/tree/master/0010-regular-expression-matching) |
 | [0053-maximum-subarray](https://github.com/keshavkhandelwall/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/keshavkhandelwall/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/keshavkhandelwall/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/keshavkhandelwall/leetcode/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/keshavkhandelwall/leetcode/tree/master/0010-regular-expression-matching) |
 ## Bit Manipulation
 |  |
 | ------- |
