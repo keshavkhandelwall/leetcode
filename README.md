@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keshavkhandelwall/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/keshavkhandelwall/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/keshavkhandelwall/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0414-third-maximum-number](https://github.com/keshavkhandelwall/leetcode/tree/master/0414-third-maximum-number) |
@@ -27,12 +28,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/keshavkhandelwall/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [0414-third-maximum-number](https://github.com/keshavkhandelwall/leetcode/tree/master/0414-third-maximum-number) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [0257-binary-tree-paths](https://github.com/keshavkhandelwall/leetcode/tree/master/0257-binary-tree-paths) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/keshavkhandelwall/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Dynamic Programming
