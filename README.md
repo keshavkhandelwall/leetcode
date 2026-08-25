@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/keshavkhandelwall/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/keshavkhandelwall/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/keshavkhandelwall/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/keshavkhandelwall/leetcode/tree/master/0010-regular-expression-matching) |
 | [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [0257-binary-tree-paths](https://github.com/keshavkhandelwall/leetcode/tree/master/0257-binary-tree-paths) |
+| [2351-first-letter-to-appear-twice](https://github.com/keshavkhandelwall/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/keshavkhandelwall/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Dynamic Programming
 |  |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1386-cinema-seat-allocation](https://github.com/keshavkhandelwall/leetcode/tree/master/1386-cinema-seat-allocation) |
+| [2351-first-letter-to-appear-twice](https://github.com/keshavkhandelwall/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Database
 |  |
 | ------- |
@@ -167,4 +170,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/keshavkhandelwall/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/keshavkhandelwall/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
