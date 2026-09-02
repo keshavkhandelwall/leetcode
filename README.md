@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/keshavkhandelwall/leetcode/tree/master/0258-add-digits) |
 | [3842-toggle-light-bulbs](https://github.com/keshavkhandelwall/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/keshavkhandelwall/leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/keshavkhandelwall/leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/keshavkhandelwall/leetcode/tree/master/0258-add-digits) |
 ## Recursion
 |  |
 | ------- |
@@ -178,4 +180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/keshavkhandelwall/leetcode/tree/master/0005-longest-palindromic-substring) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/keshavkhandelwall/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
