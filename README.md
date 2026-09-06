@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keshavkhandelwall/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/keshavkhandelwall/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/keshavkhandelwall/leetcode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/keshavkhandelwall/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/keshavkhandelwall/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/keshavkhandelwall/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keshavkhandelwall/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/keshavkhandelwall/leetcode/tree/master/0035-search-insert-position) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/keshavkhandelwall/leetcode/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 ## Divide and Conquer
 |  |
